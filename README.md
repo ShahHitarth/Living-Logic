@@ -4,7 +4,7 @@ An ESP32-based smart-home automation prototype combining manual control, Bluetoo
 
 ![Prototype](docs/images/prototype.webp)
 
-**[Demo video](https://youtu.be/hASzJ1ynFu0)** · **[Portfolio](https://shahhitarth.github.io/)**
+**[Demo video](https://youtu.be/aRhjmCQC6b4?si=dLYbFPb6HkvQK6Ew)** · **[Portfolio](https://shahhitarth.github.io/)**
 
 ## The problem
 Home automation that depends on one app or an internet connection stops being useful when either fails. This prototype explores giving the same loads several control paths, with the local ones working without Wi-Fi.
